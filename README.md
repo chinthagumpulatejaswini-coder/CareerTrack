@@ -15,6 +15,26 @@ Students can track their technical skills, manage projects, maintain job applica
 - **Student Profile:** Manage personal and academic information.
 - **Responsive Design:** User-friendly interface across desktop and mobile devices.
 
+## Project Screenshots
+
+### 1. Dashboard
+![CareerTrack Dashboard](screenshots/dashboard.png)
+
+### 2. Skills Management
+![CareerTrack Skills](screenshots/skills.png)
+
+### 3. Projects Management
+![CareerTrack Projects](screenshots/projects.png)
+
+### 4. Job Applications
+![CareerTrack Job Applications](screenshots/jobapplications.png)
+
+### 5. Student Profile
+![CareerTrack Profile](screenshots/profile.png)
+
+---
+
+
 ## Technology Stack
 
 ### Frontend
